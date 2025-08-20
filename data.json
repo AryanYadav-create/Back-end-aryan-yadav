@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "JavaScript",
+    "type": "Offer",
+    "user": "Jane Doe"
+  },
+  {
+    "id": 2,
+    "name": "Python",
+    "type": "Offer",
+    "user": "Aman Verma"
+  },
+  {
+    "id": 3,
+    "name": "Cooking",
+    "type": "Want",
+    "user": "John Smith"
+  },
+  {
+    "id": 4,
+    "name": "Photography",
+    "type": "Want",
+    "user": "Ananya Gupta"
+  }
+]
